@@ -1,6 +1,6 @@
 cask "qd" do
-  version "0.2.25"
-  sha256 "4695a3e1ff97f78e2fc7ec235e6d8a0e7edf877e7ba434543c85adcafecf843b"
+  version "0.2.26"
+  sha256 "f8c8f05903f792b451b57d9f1b420336930204a4510b01b4595a8ae1cfec318f"
 
   url "https://github.com/cdpath/homebrew-tap/releases/download/qd-v#{version}/qd-#{version}-arm64.zip"
   name "qd"
@@ -11,6 +11,7 @@ cask "qd" do
   depends_on macos: :sonoma
 
   app "qd.app"
+  binary "#{appdir}/qd.app/Contents/Helpers/qd"
 
   zap trash: [
     "~/Library/Application Support/qd",
