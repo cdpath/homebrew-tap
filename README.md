@@ -39,3 +39,22 @@ brew upgrade --cask qd
 ### 反馈
 
 用 qd 菜单「帮助 › 反馈…」，或者直接[新建 issue](https://github.com/cdpath/homebrew-tap/issues/new?template=qd-feedback.yml)。菜单「帮助 › 打开日志文件夹」里的 `qd.log` 能帮我定位问题。
+
+## HandyOCR
+
+HandyOCR 常驻菜单栏：双击 Shift，屏幕定格，用荧光笔划过或圈住文字，松手就复制到剪贴板。只支持 Apple 芯片的 Mac，需要 macOS 14 或更新版本。
+
+### 安装
+
+```sh
+brew install --cask cdpath/tap/handyocr
+```
+
+第一次打开同样会被 macOS 拦下，照上面 qd 的步骤在「隐私与安全性」里点「仍要打开」。之后按提示授予「屏幕与系统音频录制」和「输入监控」权限。
+
+### 更新
+
+```sh
+brew update
+brew upgrade --cask handyocr
+```
