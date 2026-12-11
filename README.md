@@ -47,8 +47,11 @@ HandyOCR 常驻菜单栏：双击 Shift，屏幕定格，用荧光笔划过或�
 ### 安装
 
 ```sh
+brew trust --cask cdpath/tap/handyocr
 brew install --cask cdpath/tap/handyocr
 ```
+
+新版 Homebrew 只加载信任过的第三方 tap，第一行只需要跑一次。
 
 第一次打开同样会被 macOS 拦下，照上面 qd 的步骤在「隐私与安全性」里点「仍要打开」。之后按提示授予「屏幕与系统音频录制」和「输入监控」权限。
 
