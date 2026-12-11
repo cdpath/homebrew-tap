@@ -1,6 +1,6 @@
 cask "handyocr" do
-  version "0.1.3"
-  sha256 "e2d60caa5483f25602045fdb4da6925b008843838b86fe1dde12882ac7a7f58e"
+  version "0.1.4"
+  sha256 "abe60bcd5b50aae21cbe49885d1bbba239a6d1f39ce0a808497ca1e503d9db41"
 
   url "https://github.com/cdpath/homebrew-tap/releases/download/handyocr-v#{version}/HandyOCR-#{version}-arm64.zip"
   name "HandyOCR"
