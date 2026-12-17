@@ -1,6 +1,6 @@
 cask "qd" do
-  version "0.3.2"
-  sha256 "e6899c0b8aab8b8e73a640b1b4f45a87febed417873376f451682e5a4213d265"
+  version "0.3.3"
+  sha256 "f8cc90b6aac064d4e038bb321a77b15fed579ba26d48ce77d08e448a6cc93325"
 
   url "https://github.com/cdpath/homebrew-tap/releases/download/qd-v#{version}/qd-#{version}-arm64.zip"
   name "qd"
